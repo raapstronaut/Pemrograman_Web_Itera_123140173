@@ -1,0 +1,48 @@
+*.egg
+*.egg-info
+*.pyc
+*$py.class
+*~
+.coverage
+coverage.xml
+build/
+dist/
+.tox/
+nosetests.xml
+env*/
+tmp/
+Data.fs*
+*.sublime-project
+*.sublime-workspace
+.*.sw?
+.sw?
+.DS_Store
+coverage
+test
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Package metadata
+*.egg-info/
+build/
+dist/
+
+# Local database
+*.sqlite
+*.sqlite3
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
